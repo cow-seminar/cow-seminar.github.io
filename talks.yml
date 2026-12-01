@@ -80,6 +80,9 @@
 - date: 2027-01-06
   speaker: Raphaël Henry
   speaker_url: https://www.raphael-henry.fr/
+  title: Smooth sequences and smooth words over binary alphabets
+  abstract: |
+    Smooth sequences over an alphabet of positive integers $\{a,b\}$ are sequences that are infinitely derivable, the emblematic example being the Oldenburger-Kolakoski sequence over $\{1,2\}$. The questions on this topic have been regaining attraction recently, with several papers announced in 2026. In this talk I will present two joint works with Julien Cassaigne where we study the complexity of smooth words (an important language associated to smooth sequences) and the smooth sequences over two letters of the same parity.
 
 - date: 2027-02-03
   speaker: Daniel Gabric
