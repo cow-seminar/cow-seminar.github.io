@@ -61,6 +61,7 @@
   speaker: Christian B. Hughes
   speaker_url: https://christianbhughes.com/
   title: Clustering of Return Words in the Languages of Arbitrary Standard IETs
+  video: https://youtu.be/AO6Vh-mvgRI
   abstract: |
     Interval exchange transformations (IETs) are dynamical systems that rearrange finitely many sub-intervals of an interval; their symbolic codings admit languages with rich combinatorial properties. We study return words in IET languages and their connection to the Burrows-Wheeler transform, a word transform often employed in text pre-compression, and show, via stepwise morphisms attached to an extended induction on IETs, that every return word in the language of an arbitrary standard IET is clustering with respect to the IET's defining permutation, in turn answering a question of Mélodie Lapointe.
 
