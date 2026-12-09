@@ -88,6 +88,11 @@
 - date: 2027-01-20
   speaker: Lucas Mol
   speaker_url: https://faculty.tru.ca/lmol/
+  title: An automated approach to structure theorems for minimally repetitive rich words
+  abstract: |
+    In the 1980's, Restivo and Salemi proved that every infinite overlap-free binary word $w$ contains every finite factor of the Thue-Morse word. Similar structure theorems for square-free ternary words avoiding certain pairs of factors were proven even earlier by Thue. In recent years, a surprising number of similar structure theorems have been proven for various languages of infinite words. Roughly speaking, in many contexts, it seems that restricting a language of infinite words "just enough" forces every word in the language to contain the structure of a particular morphic word.
+
+    In this talk, we share some new ideas which allow us to give a shorter proof of the previously known structure theorem for $16/7$-power-free ternary rich words, and to prove a new structure theorem for $53/25$-power-free quaternary rich words. We conjecture that similar structure theorems hold for larger alphabets. This is joint work with Lubomíra Dvořáková and Edita Pelantová.
 
 - date: 2027-02-03
   speaker: Daniel Gabric
