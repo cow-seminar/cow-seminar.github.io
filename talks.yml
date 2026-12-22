@@ -69,6 +69,7 @@
   speaker: Jeffrey O. Shallit
   speaker_url: https://cs.uwaterloo.ca/~shallit/
   title: LLM's and Combinatorics on Words
+  video: https://youtu.be/FTp5kYQQDDA
   abstract: |
     This talk will consist of three parts. In the first part, I'll briefly survey some new results that I and my co-authors have obtained this year by using various LLM's. You can see some of them on my page https://cs.uwaterloo.ca/~shallit/papers.html where an asterisk at the start of an entry means we used an LLM to obtain some or all of the results.
 
