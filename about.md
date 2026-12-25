@@ -11,4 +11,4 @@ All recorded talks are also available on our [YouTube channel](https://www.youtu
 [Jeffrey O. Shallit](https://cs.uwaterloo.ca/~shallit/), University of Waterloo;
 (formerly) [Manon Stipulanti](https://www.manon-stipulanti.be/), Université de Liège.
 
-If you are interested in giving a talk, you are welcome to contact Narad Rampersad or Anna Frid.
+If you are interested in giving a talk, you are welcome to contact Narad Rampersad, Hajime Kaneko or Anna Frid.
