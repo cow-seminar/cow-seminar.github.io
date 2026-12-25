@@ -6,6 +6,7 @@ All recorded talks are also available on our [YouTube channel](https://www.youtu
 
 **Organizers:**
 [Anna E. Frid](http://www.i2m.univ-amu.fr/perso/anna.frid/), Aix-Marseille Université;
+[Hajime Kaneko](https://trios.tsukuba.ac.jp/en/researcher/0000003624), University of Tsukuba;
 [Narad Rampersad](http://ion.uwinnipeg.ca/~nrampers/), University of Winnipeg;
 [Jeffrey O. Shallit](https://cs.uwaterloo.ca/~shallit/), University of Waterloo;
 (formerly) [Manon Stipulanti](https://www.manon-stipulanti.be/), Université de Liège.
